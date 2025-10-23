@@ -1,0 +1,15 @@
+{
+  "name": "base-autodeploy",
+  "version": "2.0.0",
+  "description": "Bot auto-deploy kontrak Solidity ke Base Mainnet dengan multi-RPC failover dan retry system (Termux ready)",
+  "main": "deploy-base-auto-failover.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "node deploy-base-auto-failover.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.0",
+    "solc": "^0.8.20"
+  }
+}
